@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.Python
+.env
+/.vscode/
+rules_embeddings.pkl
+rules.index
+.idea/
